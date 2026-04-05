@@ -1,0 +1,67 @@
+.page {
+  padding: 16px;
+}
+
+.page[data-theme='dark'] {
+  background: black;
+  color: whitesmoke;
+}
+
+.page h1 {
+  color: inherit;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.section h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: inherit;
+}
+
+.triggerBox {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px dashed;
+  cursor: default;
+  margin: 4px;
+}
+
+.btnDelete {
+  padding: 8px 16px;
+  background: crimson;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btnTheme {
+  padding: 8px 16px;
+  background: gray;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.status {
+  margin-top: 12px;
+  font-size: 13px;
+  color: dimgray;
+  min-height: 20px;
+}
+
+.page[data-theme='dark'] .status {
+  color: darkgray;
+}
+
+.parentBox {
+  padding: 16px;
+  border: 2px solid blue;
+  cursor: pointer;
+  user-select: none;
+}
