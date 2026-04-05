@@ -1,0 +1,24 @@
+.tooltip {
+  position: fixed;
+  z-index: 9999;
+  background: dimgray;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  pointer-events: none;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+.tooltip[data-theme='light'] {
+  background: white;
+  color: dimgray;
+  border: 1px solid silver;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.tooltip[data-theme='dark'] {
+  background: dimgray;
+  color: white;
+}
